@@ -1,0 +1,23 @@
+# --- Secrets & private data (NEVER commit) ---
+.env
+.env.*
+!.env.example
+leads.csv
+*.csv
+run.log
+*.log
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# --- Archives & large generated files ---
+*.zip
+*.pdf
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
